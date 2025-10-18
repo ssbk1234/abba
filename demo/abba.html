@@ -8,9 +8,11 @@
         <script src="../lib/protovis-r3.2.js"></script>
         <script src="../lib/hash.js"></script>
         <script src="../lib/jstat-min-08fb5e8.js"></script>
+        <script src="../lib/xlsx.full.min.js"></script>
         <script src="../abba/stats.js"></script>
         <script src="../abba/render.js"></script>
         <script src="app.js"></script>
+        <script src="excel-upload.js"></script>
         <script src="onload.js"></script>
     </head>
     <body>
@@ -20,6 +22,28 @@
                 <h2>A/B testing statistics</h2>
             </header>
             <div class="section-two">
+                <div class="excel-upload-section">
+                    <h3>Upload Excel Workbook</h3>
+                    <p>Upload an Excel file with your A/B test data. The file should have columns for: Label, Successes, and Trials.</p>
+                    <div class="upload-container">
+                        <input type="file" id="excel-file-input" accept=".xlsx,.xls" />
+                        <button type="button" id="upload-button" disabled>Parse Excel Data</button>
+                        <span class="upload-status"></span>
+                    </div>
+                    <div class="upload-help">
+                        <details>
+                            <summary>Expected Excel Format</summary>
+                            <p>Your Excel file should have these columns (in any order):</p>
+                            <ul>
+                                <li><strong>Label</strong>: Name of the test group (e.g., "Baseline", "Variation 1")</li>
+                                <li><strong>Successes</strong>: Number of successful conversions</li>
+                                <li><strong>Trials</strong>: Total number of trials/samples</li>
+                            </ul>
+                            <p>The first row should contain column headers.</p>
+                        </details>
+                    </div>
+                    <hr class="section-divider" />
+                </div>
                 <form class="inputs">
                     <table>
                         <thead>

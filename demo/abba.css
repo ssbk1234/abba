@@ -211,3 +211,102 @@ input, button {
 .result-row > * {
     vertical-align: top;
 }
+
+/* Excel Upload Styles */
+.excel-upload-section {
+    margin-bottom: 2em;
+}
+
+.excel-upload-section h3 {
+    color: #1380A7;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+}
+
+.excel-upload-section p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 1em;
+}
+
+.upload-container {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin-bottom: 1em;
+}
+
+#excel-file-input {
+    padding: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+    flex: 1;
+    max-width: 300px;
+}
+
+#upload-button {
+    padding: 0.5em 1em;
+    background: #1380A7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#upload-button:hover:not(:disabled) {
+    background: #0f6b8a;
+}
+
+#upload-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.upload-status {
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.upload-status.success {
+    color: #26B43C;
+}
+
+.upload-status.error {
+    color: #B42647;
+}
+
+.upload-help {
+    margin-bottom: 1em;
+}
+
+.upload-help details {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 0.5em;
+}
+
+.upload-help summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #1380A7;
+    margin-bottom: 0.5em;
+}
+
+.upload-help ul {
+    margin-top: 0.5em;
+    margin-left: 1em;
+}
+
+.upload-help li {
+    margin-bottom: 0.3em;
+    margin-left: 1em;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 1.5em 0;
+}
