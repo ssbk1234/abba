@@ -1,0 +1,5 @@
+Label,Successes,Trials
+Baseline,120,1000
+Variation 1,135,1050
+Variation 2,98,980
+Variation 3,142,1020
